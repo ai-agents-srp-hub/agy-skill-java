@@ -1,0 +1,16 @@
+{
+  "name": "agy-skill-java",
+  "displayName": "Antigravity Java Skill Pack",
+  "version": "1.0.0",
+  "description": "JDK 25 및 JSpecify 사양 기반의 package-info.java 명세 생성 등 Java 개발 지원 스킬 세트입니다.",
+  "author": {
+    "name": "ai-agents-srp-hub"
+  },
+  "repository": "https://github.com/ai-agents-srp-hub/agy-skill-java",
+  "license": "Apache-2.0",
+  "icon": "./assets/logo.svg",
+  "skills": "./.agents/skills",
+  "suggestedPrompts": [
+    "현재 Java 패키지에 대한 표준 package-info.java 파일을 생성해 줘"
+  ]
+}
